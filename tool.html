@@ -417,6 +417,8 @@ tbody tr:last-child td{ border-bottom:none; }
 .chbody ul.merit li > b:first-child{ display:block; font-size:17px; margin-bottom:3px; }
 
 /* 使い方ページだけの足し分 */
+/* 目次やURLから飛んだとき、するするとは動かさず、その場にすぐ出す */
+html{ scroll-behavior:auto; }
 .page{ max-width:760px; }
 .cover{ background:var(--sky); }
 .cover .kicker{ background:none; padding:0; border-radius:0; }
